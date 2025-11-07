@@ -1,0 +1,14 @@
+/* css/style.css */
+
+/* Tambahan styling opsional (boleh kosong kalau tidak perlu) */
+
+/* Agar card pada daftar menu punya sedikit efek hover */
+#menuList > div:hover {
+  transform: scale(1.02);
+  transition: 0.2s;
+}
+
+/* Agar tombol lebih smooth saat hover */
+button {
+  transition: 0.2s;
+}
